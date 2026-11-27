@@ -1,4 +1,4 @@
-# unmarkdown-com
+# Unmarkdown
 
 <!-- API-EVANGELIST-PROVENANCE:BEGIN -->
 > ### About this repository
@@ -64,5 +64,140 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-unmarkdown-com is a company surfaced via the API Evangelist harvest backlog (source: mcp-registry) and added to the network as a stub for full-pipeline profiling.
-- https://unmarkdown.com/
+Unmarkdown provides a markdown conversion and publishing platform that lets users write or paste markdown, select from 62 professional templates, and publish instantly to a shareable URL. It formats the content for destinations such as Google Docs, Microsoft Word, Slack, Email and plain text. The service is aimed at developers and other users who need to create and distribute formatted documents quickly.
+
+**Areas:** Markdown · Publishing · Templates · Developers · Document Formatting · Destinations
+
+## Unmarkdown on APIs.io
+
+Everything profiled for Unmarkdown is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/unmarkdown-com/](https://apis.io/providers/unmarkdown-com/)** — or go straight to one of the APIs or properties below.
+
+### APIs (5)
+
+- [Unmarkdown Convert API](https://apis.io/apis/unmarkdown-com/unmarkdown-com-convert-api/) — The Convert API from Unmarkdown, for convert.
+- [Unmarkdown Demo API](https://apis.io/apis/unmarkdown-com/unmarkdown-com-demo-api/) — The Demo API from Unmarkdown, for demo.
+- [Unmarkdown Documents API](https://apis.io/apis/unmarkdown-com/unmarkdown-com-documents-api/) — The Documents API from Unmarkdown, for documents.
+- [Unmarkdown Templates API](https://apis.io/apis/unmarkdown-com/unmarkdown-com-templates-api/) — The Templates API from Unmarkdown, for templates.
+- [Unmarkdown Usage API](https://apis.io/apis/unmarkdown-com/unmarkdown-com-usage-api/) — The Usage API from Unmarkdown, for usage.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [Unmarkdown Agentic Access](https://apis.io/agentic-access/unmarkdown-com/unmarkdown-com-agentic-access/)
+
+#### JSON Schema (6)
+
+The data models the API reads and writes.
+
+- [ConvertRequest](https://apis.io/schemas/unmarkdown-com/unmarkdown-com-convert-request/)
+- [CreateAndPublishRequest](https://apis.io/schemas/unmarkdown-com/unmarkdown-com-create-and-publish-request/)
+- [CreateDocumentRequest](https://apis.io/schemas/unmarkdown-com/unmarkdown-com-create-document-request/)
+- [DocumentResponse](https://apis.io/schemas/unmarkdown-com/unmarkdown-com-document-response/)
+- [PublishRequest](https://apis.io/schemas/unmarkdown-com/unmarkdown-com-publish-request/)
+- [PublishResponse](https://apis.io/schemas/unmarkdown-com/unmarkdown-com-publish-response/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Unmarkdown Com Context](https://apis.io/jsonld/unmarkdown-com/unmarkdown-com-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Unmarkdown API Rules](https://apis.io/rules/unmarkdown-com/unmarkdown-com-rules/)
+
+#### Security (2)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [Unmarkdown Authentication](https://apis.io/security/unmarkdown-com/unmarkdown-com-authentication/)
+- [Unmarkdown Domain Security](https://apis.io/security/unmarkdown-com/unmarkdown-com-domain-security/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [Unmarkdown Plans Pricing](https://apis.io/plans/unmarkdown-com/unmarkdown-com-plans-pricing/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://unmarkdown.com/)
+- [Documentation](https://docs.unmarkdown.com/)
+- [Getting started](https://unmarkdown.com/pricing)
+- [API reference](https://unmarkdown.com/openapi.json)
+- [Support](https://unmarkdown.com/help)
+- [Changelog](https://docs.unmarkdown.com/resources/changelog)
+- [Blog](https://unmarkdown.com/blog)
+- [Terms of service](https://unmarkdown.com/terms)
+- [Privacy policy](https://unmarkdown.com/privacy)
+- [GitHub](https://github.com/UnMarkdown)
+- [Status](https://status.unmarkdown.com)
+
+## API Evangelist rating
+
+**Kin Score 58.7** — strong · rubric 0.30.0 · scored 2026-11-27
+
+| Facet | Score |
+|---|---|
+| Discoverability | 69.6 |
+| Contract quality | 72.9 |
+| Contract governance | 79.1 |
+| Operational transparency | 33.3 |
+| Developer ergonomics | 63.6 |
+| Access clarity | 32.3 |
+
+**Agent readiness 54.9** — agent-ready (gated down from agent-native)
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | unknown |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | served (partial credit) |
+| Idempotency | — |
+| Error Semantics | verified |
+| OpenAPI Examples | verified |
+| Rate Limit Signal | — |
+| Event Surface Described | — |
+| Agent Skills | unknown |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | served (partial credit) |
+| Protected Resource Metadata | verified |
+| Dynamic Client Registration | yes |
+| Agentic Commerce | — |
+| Pagination Ratio | partial |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
+
+**Regulatory alignment 18.6** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/unmarkdown-com/](https://apis.io/providers/unmarkdown-com/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Unmarkdown: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/unmarkdown-com/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
